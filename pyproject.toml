@@ -1,0 +1,24 @@
+[project]
+name = "pattern"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13.0"
+dependencies = [
+    "numpy>=2.3.3",
+    "ruff>=0.13.2",
+]
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]  # PEP8, Pyflakes, isort, pyupgrade, bugbear, simplify
+ignore = []  # hier kannst du ggf. Codes ausschließen
+
+# Optional: Formatierer von Ruff (wenn du willst, dass Ruff Formating machen darf)
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+[dependency-groups]
+dev = [
+    "black>=25.9.0",
+    "ruff>=0.13.2",
+]
